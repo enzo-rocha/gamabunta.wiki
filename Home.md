@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcriticalhits.com.br%2Fanime%2Fpor-que-naruto-raramente-invoca-gamabunta%2F&psig=AOvVaw0kgTOw1s82KxP-A0slUEml&ust=1720555296501000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJCkjoyemIcDFQAAAAAdAAAAABAK)
